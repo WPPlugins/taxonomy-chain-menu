@@ -1,0 +1,22 @@
+<wpml-config>
+    <shortcodes>
+        <shortcode>
+            <tag>taxonomy_chain_menu</tag>
+            <attributes>
+                <attribute>label_taxonomy</attribute>
+                <attribute>label_post</attribute>
+                <attribute>button_title</attribute>
+                <attribute>label_before</attribute>
+            </attributes>
+        </shortcode>
+        <shortcode>
+            <tag>pn_chain_menu</tag>
+            <attributes>
+                <attribute>label_taxonomy</attribute>
+                <attribute>label_post</attribute>
+                <attribute>button_title</attribute>
+                <attribute>label_before</attribute>
+            </attributes>
+        </shortcode>
+    </shortcodes>
+</wpml-config>
